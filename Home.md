@@ -1,1 +1,1 @@
-Welcome to the QQwry wiki!
+[IP地址转化为数值的方案讨论](https://github.com/cnwhy/lib-qqwry/wiki/IP%E5%9C%B0%E5%9D%80%E8%BD%AC%E5%8C%96%E4%B8%BA%E6%95%B0%E5%80%BC%E7%9A%84%E6%96%B9%E6%A1%88)
